@@ -1,7 +1,7 @@
 Client Lead Management System (Mini CRM) - Task 2
 Intern Name: Diya Bhoda
 
-Intern ID: [Insert Your CIN ID Here]
+
 
 Track: Full Stack Web Development (FS)
 
